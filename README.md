@@ -1,59 +1,80 @@
-# MyAngularApp
+# Angular - Overview
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.7.
+## What is Angular?
 
-## Development server
+Angular is a TypeScript-based front-end framework developed by Google for building dynamic, single-page web applications using a structured, component-based architecture.
 
-To start a local development server, run:
+---
 
-```bash
-ng serve
-```
+## Why use Angular?
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+* Provides a complete framework (no need to combine multiple libraries)
+* Strong architecture for large-scale applications
+* Built-in tools for routing, forms, HTTP requests
+* Uses TypeScript for better maintainability and scalability
+* Supports two-way data binding for real-time UI updates
 
-## Code scaffolding
+---
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Key Features
 
-```bash
-ng generate component component-name
-```
+* Component-based architecture
+* Two-way data binding
+* Dependency Injection
+* Routing and navigation
+* Reactive forms and template-driven forms
+* Built-in HTTP client
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
 
-```bash
-ng generate --help
-```
+## Types / Core Building Blocks
 
-## Building
+### 1. Components
 
-To build the project run:
+Reusable UI building blocks that control a part of the screen.
 
-```bash
-ng build
-```
+### 2. Modules
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Logical groupings of components, services, and other features.
 
-## Running unit tests
+### 3. Services
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+Used for business logic, data sharing, and API communication.
 
-```bash
-ng test
-```
+### 4. Directives
 
-## Running end-to-end tests
+Extend HTML behavior (e.g., *ngIf, *ngFor).
 
-For end-to-end (e2e) testing, run:
+### 5. Pipes
 
-```bash
-ng e2e
-```
+Transform data in templates (e.g., date, currency).
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+---
 
-## Additional Resources
+## Advantages
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+* Structured and scalable
+* Strong community and enterprise support
+* Full-featured framework
+
+---
+
+## Disadvantages
+
+* Steep learning curve
+* More complex than lightweight libraries
+* Heavier bundle size
+
+---
+
+## When to Use Angular
+
+* Large enterprise applications
+* Projects requiring strict structure
+* Teams working on scalable systems
+
+---
+
+## Conclusion
+
+Angular is a powerful, opinionated framework best suited for large-scale applications where maintainability and structure matter more than simplicity.
